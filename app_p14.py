@@ -1,4 +1,4 @@
-%%writefile app_p14.py
+
 # app.py
 import streamlit as st
 import pandas as pd
