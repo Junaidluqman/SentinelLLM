@@ -9,3 +9,5 @@ numpy
 python-dotenv
 joblib
 scikit-learn
+streamlit
+datasets
