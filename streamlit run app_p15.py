@@ -1,4 +1,4 @@
-%%writefile app_p15.py
+
 # NOTE: needs vectorizer.pkl and model.pkl saved from your trained model; replace with your final app.py
 import re, joblib
 import streamlit as st
